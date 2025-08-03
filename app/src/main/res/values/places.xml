@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- String resource for Attraction Museum of Tomorrow -->
+    <string name="attraction_museum_of_tomorrow">Museum of Tomorrow</string>
+
+    <!-- String resource for Attraction Museum of Art -->
+    <string name="attraction_museum_of_art">Museum of Art</string>
+
+    <!-- String resource for Attraction Museum MAC-->
+    <string name="attraction_mac">MAC</string>
+
+    <!-- String resource for Attraction Museum Catete Palace -->
+    <string name="attraction_catete_palace">Catete Palace</string>
+
+    <!-- String resource for Attraction Museum of Modern Art -->
+    <string name="attraction_museum_of_modern_art">Museum of Modern Art</string>
+
+    <!-- String resource for Attraction Restaurant Artigiono -->
+    <string name="restaurant_artigiano">Artigiano Ristorante</string>
+
+    <!-- String resource for Attraction Restaurant Alessandro-->
+    <string name="restaurant_alesssandro">Alessandro &amp; Frederico Café</string>
+
+    <!-- String resource for Attraction 7zero6 -->
+    <string name="restaurant_7zero6">7zero6</string>
+
+    <!-- String resource for Attraction Restaurant Paris Gastro -->
+    <string name="restaurant_paris_gastro">Paris Gastrô</string>
+
+    <!-- String resource for Attraction Restaurant Sushi Leblon -->
+    <string name="restaurant_sushi_leblon">Sushi Leblon</string>
+
+    <!-- String resource for Attraction Restaurant Marius -->
+    <string name="restaurant_marius">Marius</string>
+
+    <!-- String resource for Attraction Statue of Christ -->
+    <string name="christ_the_redeemer">Christ the Redeemer</string>
+
+    <!-- String resource for Attraction Jardim Botanico -->
+    <string name="jardim_botanico">Jardim Botânico</string>
+
+    <!-- String resource for Attraction Sugar Loaf -->
+    <string name="sugar_loaf">Sugar Loaf Trail</string>
+
+    <!-- String resource for Attraction Ipanema Beach -->
+    <string name="ipanema_beach">Ipanema Beach</string>
+
+    <!-- String resource for Attraction Parque Lage -->
+    <string name="parque_lage">Parque Lage</string>
+
+    <!-- String resource for Attraction Forte de Copacabana -->
+    <string name="forte_de_copacabana">Forte de Copacabana</string>
+
+    <!-- String resource for the Bar ViaSete -->
+    <string name="viasete">ViaSete</string>
+
+    <!-- String resource for the Bar Urca -->
+    <string name="barurca">Bar Urca</string>
+
+    <!-- String resource for the Bar Delirium -->
+    <string name="delirium">Delirium Café</string>
+
+    <!-- String resource for the Bar ViaSete -->
+    <string name="pubescondido">Pub Escondido</string>
+
+    <!-- String resource for the Bar Boteco Belmonte -->
+    <string name="botecobelmonte">Boteco Belmonte</string>
+
+    <!-- OPENS ON -->
+
+    <string name="open_hours_museum_of_tomorrow">Hours: 08:00-17:00</string>
+
+    <string name="open_hours_museum_of_art">Hours: 08:00-17:00</string>
+
+    <string name="open_hours_mac">Hours: 08:00-17:00</string>
+
+    <string name="open_hours_catete_palace">Hours: 08:00-17:00</string>
+
+    <string name="open_hours_museum_of_modern_art">Hours: 10:00-17:00</string>
+
+    <string name="open_hours_artigiano">Hours: 10:00-00:00</string>
+
+    <string name="open_hours_alesssandro">Hours: 10:00-23:00</string>
+
+    <string name="open_hours_7zero6">Hours: 11:00-23:00</string>
+
+    <string name="open_hours_paris_gastro">Hours: 11:00-23:00</string>
+
+    <string name="open_hours_sushi_leblon">Hours: 10:00-23:00</string>
+
+    <string name="open_hours_marius">Hours: 11:00-23:00</string>
+
+    <string name="open_hours_christ_the_redeemer">Hours: 08:00-17:00</string>
+
+    <string name="open_hours_jardim_botanico">Hours: 07:00-17:00</string>
+
+    <string name="open_hours_sugar_loaf">Hours: 08:00-21:00</string>
+
+    <string name="open_hours_ipanema_beach"></string>
+
+    <string name="open_hours_parque_lage">Hours: 08:00-17:00</string>
+
+    <string name="open_hours_forte_de_copacabana">Hours: 08:00-17:00</string>
+
+    <string name="open_hours_viasete">Hours: 10:00-01:00</string>
+
+    <string name="open_hours_barurca">Hours: 10:00-01:00</string>
+
+    <string name="open_hours_delirium">Hours: 11:00-00:00</string>
+
+    <string name="open_hours_pubescondido">Hours: 17:00-02:00</string>
+
+    <string name="open_hours_botecobelmonte">Hours: 10:00-02:00</string>
+
+    <!-- PHONE NUMBERS -->
+
+    <string name="phone_museum_of_tomorrow">Phone: 3200-4587</string>
+
+    <string name="phone_museum_of_art">Phone: 2345-6555</string>
+
+    <string name="phone_mac">Phone: 4123-6546</string>
+
+    <string name="phone_catete_palace">Phone: 3254-7898</string>
+
+    <string name="phone_museum_of_modern_art">Phone: 3256-5555</string>
+
+    <string name="phone_christ_the_redeemer"></string>
+
+    <string name="phone_jardim_botanico">Phone: 3200-8100</string>
+
+    <string name="phone_sugar_loaf">Phone: 2540-5000</string>
+
+    <string name="phone_ipanema_beach"></string>
+
+    <string name="phone_parque_lage">Phone: 2132-8565</string>
+
+    <string name="phone_forte_de_copacabana">Phone: 3654-5464</string>
+
+    <!-- Bars phone numers -->
+
+    <string name="phone_viasete">Phone: 3216-8425</string>
+
+    <string name="phone_barurca">Phone: 2540-9565</string>
+
+    <string name="phone_delirium">Phone: 2265-4561</string>
+
+    <string name="phone_pubescondido">Phone: 3465-4612</string>
+
+    <string name="phone_botecobelmonte">Phone: 3265-8456</string>
+
+    <!-- Bars phone numers -->
+    <string name="phone_restaurant_artigiano">Phone: 2422-8456</string>
+
+    <string name="phone_restaurant_alesssandro">Phone: 3222-4565</string>
+
+    <string name="phone_restaurant_7zero6">Phone: 3144-4598</string>
+
+    <string name="phone_restaurant_paris_gastro">Phone: 4214-5544</string>
+
+    <string name="phone_restaurant_sushi_leblon">Phone: 3456-8555</string>
+
+    <string name="phone_restaurant_marius">Phone: 3100-4555</string>
+
+</resources>

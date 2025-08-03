@@ -1,0 +1,129 @@
+<!-- Copyright (C) 2016 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <!-- Title for the application. [CHAR LIMIT=12] -->
+    <string name="app_name">Rio Tour Guide</string>
+
+    <!-- Category name for bars [CHAR LIMIT=20] -->
+    <string name="category_bars">Bars</string>
+
+    <!-- Category name for the Museums [CHAR LIMIT=20] -->
+    <string name="category_museums">Museums</string>
+
+    <!-- Category name for the Sights [CHAR LIMIT=20] -->
+    <string name="category_sights">Sights</string>
+
+    <!-- Category name for the Restaurants [CHAR LIMIT=20] -->
+    <string name="category_to_eat">To Eat</string>
+
+    <!-- Category name for the Restaurants [CHAR LIMIT=20] -->
+    <string name="category_restaurants">Restaurants</string>
+
+        <string-array name="tab_titles">
+            <item>Sights</item>
+            <item>To Eat</item>
+            <item>Museums</item>
+            <item>Bars</item>
+        </string-array>
+
+    <!-- Strings with Address for the Museum of Tomorrow -->
+    <string name="museum_of_tomorrow">Address: Praça Mauá, 1 - Centro,
+            20081-240, Brazil</string>
+
+    <!-- Strings with Address for the Museum of Art -->
+    <string name="museum_of_art">Address: Praça Mauá, 5 - Centro,
+            20081-240
+            , Brazil</string>
+
+    <!-- Strings with Address for the Museum MAC -->
+    <string name="museum_mac">Address: Mirante da Boa Viagem,
+            24210-390</string>
+
+    <!-- Strings with Address for the Museum Catete Palace -->
+    <string name="catate_palace">Address: R. do Catete, 153 - Catete, 22220-000
+            </string>
+
+    <!-- Strings with Address for the Museum of Modern art -->
+    <string name="museum_or_modern_art">Address: Av. Infante Dom Henrique, 85 - Parque do Flamengo,
+            20021-140</string>
+
+    <!-- Strings with Address for Christ Statue-->
+    <string name="adress_christ">Address: Parque Nacional da Tijuca - Alto da Boa Vista
+        </string>
+
+    <!-- Strings with Address for Jardim Botanico-->
+    <string name="adress_jardim_botanico">Address: Jardim Botânico, 1008 - Jardim Botânico,
+            22460-030</string>
+
+    <!-- Strings with Address for the Sugar Loaf-->
+    <string name="adress_sugar_loaf">Alameda dos Instrutores - Urca,
+            22291-060</string>
+
+    <!-- Strings with Address for the Ipanema Beach-->
+    <string name="address_ipanema_beach">Av. Vieira Souto, 321 - Ipanema,
+            22420-004</string>
+
+    <!-- Strings with Address for Parque Lage-->
+    <string name="address_parque_lage">Rua Jardim Botânico, 414 - Jardim Botânico,
+            22461-000</string>
+
+    <!-- Strings with Address for the Forte of Copacabana-->
+    <string name="address_forte_de_copacabana">Address: Avenida Atlantica 4240, Copacabana
+            22070-020, Brazil</string>
+
+    <!-- Strings with Address for the Artigiano Restaurant-->
+    <string name="adress_artigiano">Address: Av. Epitácio Pessoa, 204 - Ipanema,
+        22471-002</string>
+
+    <!-- Strings with Address for the Alesandro Restaurant-->
+    <string name="adress_alessandro">Address: Rua Garcia d\'Avila, 134 - Ipanema,
+        22421-010</string>
+
+    <!-- Strings with Address for the 7zero6 Restaurant-->
+    <string name="adress_7zero6">Address: Avenida Vieira Souto, 706 - Cobertura - Ipanema,
+        22420-012</string>
+
+    <!-- Strings with Address for the Paris Gastro Restaurant-->
+    <string name="adress_paris_gastro">Address: Praia do Flamengo, 340 - Flamengo,
+        22210-065</string>
+
+    <!-- Strings with Address for the Sushi Leblon Restaurant-->
+    <string name="adress_sushi_leblon">Address: Rua Dias Ferreira, 256 - Leblon,
+        22431-050</string>
+
+    <!-- Strings with Address for the Marius Restaurant-->
+    <string name="adress_marius">Address: Av. Atlântica, 290 - Copacabana,
+        22010-000</string>
+
+    <!-- Strings with Address for the Bar Urca-->
+    <string name="adddress_bar_urca">Address: Rua Cândido Gaffrée, 205 - Urca,
+            22291-080</string>
+
+    <!-- Strings with Address for the Pub Escondido Bar-->
+    <string name="adddress_pubescondido">Address: Rua Aires de Saldanha, 98 - Copacabana,
+            22060-030</string>
+
+    <!-- Strings with Address for the Delirium Bar-->
+    <string name="adddress_delirium">Address: Rua Barão da Torre, 183 - Ipanema, 22411-000</string>
+
+    <!-- Strings with Address for the Belmonte Leblon Bar-->
+    <string name="adddress_belmonteleblon">Address: Rua Dias Ferreira, 521 - Leblon,
+            22431-050</string>
+
+    <!-- Strings with Address for the ViaSete Bar-->
+    <string name="adddress_viasete">Address: Rua Garcia d\'Avila, 125 - Ipanema,
+            22421-010</string>
+
+</resources>
